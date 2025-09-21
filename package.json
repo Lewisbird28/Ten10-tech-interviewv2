@@ -1,0 +1,13 @@
+{
+  "name": "cypress-framework",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "cypress open"
+  },
+  "devDependencies": {
+    "cypress": "^13.13.0",
+    "@badeball/cypress-cucumber-preprocessor": "^20.0.0",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.0",
+    "esbuild": "^0.21.5"
+  }
+}

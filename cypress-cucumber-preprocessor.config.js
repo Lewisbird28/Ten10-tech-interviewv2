@@ -1,0 +1,6 @@
+module.exports = {
+  stepDefinitions: [
+    "cypress/e2e/**/*.steps.{js,ts}",
+    "cypress/support/step_definitions/**/*.js"
+  ],
+};
